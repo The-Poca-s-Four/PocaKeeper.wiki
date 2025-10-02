@@ -37,6 +37,7 @@
 ### Hành vi theo dõi chi tiêu & khó khăn
 * Lý do không dùng cách thủ công (sổ/Excel): “mất nhiều thời gian” 60,3%; “khó duy trì lâu dài” 46,6%; “không có thói quen” 54,8%; “dữ liệu dễ thất lạc/khó tổng hợp” 31,5%. → Nhu cầu mạnh về tiết kiệm thao tác và giảm gánh nặng ghi chép.
 * Khó khăn khi dùng app tài chính hiện có: “không phù hợp nhu cầu” 32,9%; “giao diện phức tạp” 28,8%; lo ngại bảo mật 47,9%. → Ưu tiên UI tối giản, minh bạch dữ liệu.
+
 **Nhu cầu & mức sẵn sàng với giải pháp mới**
 * Safe-to-Spend (STS): ~93,2% muốn app hiển thị số “được phép xài”; nhịp hiển thị ưa thích: tuần (49,3%) > tháng (42,3%) > ngày (8,5%); cách hiển thị: con số đơn giản (67,1%) > biểu đồ tóm tắt (53,4%).
 * Tự động hóa: “nhắc khi sắp vượt ngân sách” 79,5%; “gợi ý tiết kiệm” 52,1%; tầm quan trọng automation ở mức trung bình–cao (điểm 3–5 cộng lại ≈ 79%).

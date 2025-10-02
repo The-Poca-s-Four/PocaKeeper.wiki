@@ -27,4 +27,43 @@
 <img width="1140" height="506" alt="image" src="https://github.com/user-attachments/assets/2f25636f-8250-44b8-97f0-8928400571d8" />
 <img width="1138" height="507" alt="image" src="https://github.com/user-attachments/assets/889a451d-387c-4c2b-9d4a-965f1dd5f72f" />
 
+## Kết luận
+
+### Chân dung mẫu khảo sát & độ tin cậy
+* Quy mô: 73 phản hồi hợp lệ.
+* Nguồn thu nhập: trợ cấp gia đình chiếm ~79,5%; làm thêm ~37%; học bổng ~17,8%. Thu nhập biến động mức vừa–cao (nhóm “hơi/khá/rất biến động” cộng lại >60%).
+* Phương thức chi tiêu: ví điện tử/chuyển khoản ~84,9%; tiền mặt ~71,2%; thẻ NH ~41,1%.
+
+### Hành vi theo dõi chi tiêu & khó khăn
+* Lý do không dùng cách thủ công (sổ/Excel): “mất nhiều thời gian” 60,3%; “khó duy trì lâu dài” 46,6%; “không có thói quen” 54,8%; “dữ liệu dễ thất lạc/khó tổng hợp” 31,5%. → Nhu cầu mạnh về tiết kiệm thao tác và giảm gánh nặng ghi chép.
+* Khó khăn khi dùng app tài chính hiện có: “không phù hợp nhu cầu” 32,9%; “giao diện phức tạp” 28,8%; lo ngại bảo mật 47,9%. → Ưu tiên UI tối giản, minh bạch dữ liệu.
+**Nhu cầu & mức sẵn sàng với giải pháp mới**
+* Safe-to-Spend (STS): ~93,2% muốn app hiển thị số “được phép xài”; nhịp hiển thị ưa thích: tuần (49,3%) > tháng (42,3%) > ngày (8,5%); cách hiển thị: con số đơn giản (67,1%) > biểu đồ tóm tắt (53,4%).
+* Tự động hóa: “nhắc khi sắp vượt ngân sách” 79,5%; “gợi ý tiết kiệm” 52,1%; tầm quan trọng automation ở mức trung bình–cao (điểm 3–5 cộng lại ≈ 79%).
+* Quỹ tích lũy cho chi tiêu không định kỳ: ~89% quan tâm; cách để dành: tự đặt mục tiêu & góp dần 59,4% > tự động trích % 40,6%.
+* Mức sẵn sàng thử app mới: sẵn sàng/rất sẵn sàng ~61,7% (50,7% + 11%). Tính năng quan trọng nhất: phân loại thủ công 56,2%; quỹ tích lũy 46,6%; STS hằng ngày 45,2%; cảnh báo vượt hạn mức 41,1%.
+
+_Insight tổng hợp → Định hướng sản phẩm_
+1. Giảm ghi chép + UI cực đơn giản + minh bạch bảo mật. 
+2. STS theo tuần là “ngôi sao tính năng”: hiển thị một con số + cảnh báo sớm. 
+3. Quỹ tích lũy dưới dạng mục tiêu góp dần phù hợp thói quen sinh viên. 
+4. Cần chế độ phân loại “nhẹ tay” (chạm ít bước), vì người dùng vẫn coi “phân loại thủ công” là quan trọng, nhưng ghét tốn thời gian. 
+
+### Đối chiếu giả định ban đầu & điều chỉnh scope
+* Từ mô tả → Insight → Điều chỉnh: Với kết quả trên, nhóm nên ưu tiên “App STS-weekly + cảnh báo + quỹ mục tiêu”, trước khi mở rộng tính năng nâng cao.
+* Tự đánh giá quy trình khảo sát: chốt thời điểm kết thúc + số phản hồi; ghi lại bài học (câu hỏi ngắn gọn, kênh phát tán phù hợp) để cải thiện vòng sau.
+
+### Bộ tiêu chí
+**Functional:**
+
+* STS theo tuần (Có/Không; mức tùy chỉnh; cảnh báo sớm).
+* Quỹ tích lũy (mục tiêu góp dần; tự động trích %; nhắc tiến độ).
+* Phân loại chi tiêu “nhẹ tay” (số bước để thêm khoản chi; gợi ý hạng mục; auto-tag từ mô tả).
+* Tự động hóa (cảnh báo vượt hạn mức; gợi ý tiết kiệm).
+
+**UX/Trust:**
+ 5) Thao tác (số chạm/bước cho 3 tác vụ thường dùng).
+ 6) Hiển thị “một con số STS” rõ ràng (màn hình chính).
+ 7) Bảo mật & quyền riêng tư (chính sách dữ liệu minh bạch, chế độ offline).
+ 8) Hiệu năng (độ mượt; thời gian mở app).
 ------------------------------------------------------Hết-----------------------------------------

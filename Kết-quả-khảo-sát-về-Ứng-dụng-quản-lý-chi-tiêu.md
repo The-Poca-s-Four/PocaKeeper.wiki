@@ -66,4 +66,5 @@ _Insight tổng hợp → Định hướng sản phẩm_
  6) Hiển thị “một con số STS” rõ ràng (màn hình chính).
  7) Bảo mật & quyền riêng tư (chính sách dữ liệu minh bạch, chế độ offline).
  8) Hiệu năng (độ mượt; thời gian mở app).
+
 ------------------------------------------------------Hết-----------------------------------------

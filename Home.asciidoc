@@ -9,8 +9,11 @@ FinBuddy là một ứng dụng di động được thiết kế riêng cho sinh
 Ứng dụng tập trung vào một ý tưởng cốt lõi: hiển thị con số “Safe-to-Spend” – số tiền mà người dùng có thể chi tiêu an toàn trong ngày hoặc trong tuần, sau khi đã tự động trích quỹ cho các khoản chi không định kỳ (học phí, quà tặng, thiết bị học tập…).
 
 **Mục tiêu của FinBuddy là**:
-. Giúp sinh viên hiểu và kiểm soát thói quen chi tiêu của mình mà không cần thao tác phức tạp.
-. Giảm căng thẳng tài chính và tạo động lực tiết kiệm thông qua cơ chế “quỹ tích lũy”.
-. Xây dựng giao diện tối giản, tập trung vào một màn hình chính thể hiện rõ “Hôm nay bạn có thể xài tối đa bao nhiêu”.
-. Tạo thói quen kỷ luật tài chính cho thế hệ sinh viên mới, từ đó giúp họ chuẩn bị tốt hơn cho giai đoạn đi làm sau khi tốt nghiệp.
+- Giúp sinh viên hiểu và kiểm soát thói quen chi tiêu của mình mà không cần thao tác phức tạp.
+
+- Giảm căng thẳng tài chính và tạo động lực tiết kiệm thông qua cơ chế “quỹ tích lũy”.
+
+- Xây dựng giao diện tối giản, tập trung vào một màn hình chính thể hiện rõ “Hôm nay bạn có thể xài tối đa bao nhiêu”.
+
+- Tạo thói quen kỷ luật tài chính cho thế hệ sinh viên mới, từ đó giúp họ chuẩn bị tốt hơn cho giai đoạn đi làm sau khi tốt nghiệp.
 

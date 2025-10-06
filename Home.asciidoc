@@ -2,7 +2,7 @@
 FinBuddy – Ứng dụng quản lý chi tiêu dành cho sinh viên
 
 **Slogan**:
-“Biết giới hạn của mình để sống khỏe đến cuối tháng.”
+“Know your limit for a better end-of-month”
 
 **Purpose and Goals**:
 FinBuddy là một ứng dụng di động được thiết kế riêng cho sinh viên – những người có nguồn thu nhập nhỏ lẻ, không ổn định và thường gặp khó khăn trong việc quản lý chi tiêu. Dự án hướng đến việc giúp sinh viên kiểm soát tài chính cá nhân một cách đơn giản, trực quan và thực tế hơn so với các ứng dụng hiện có như MoMo hay ZaloPay.

@@ -12,7 +12,7 @@ Mục tiêu của FinBuddy là:
 
 - Giúp sinh viên hiểu và kiểm soát thói quen chi tiêu của mình mà không cần thao tác phức tạp.
 
-- Giảm căng thẳng tài chính và tạo động lực tiết kiệm thông qua cơ chế “quỹ tích lũy”.
+- Giảm căng thẳng tài chính và tạo động lực tiết kiệm thông qua cơ chế “zero-based budgeting”.
 
 - Xây dựng giao diện tối giản, tập trung vào một màn hình chính thể hiện rõ “Hôm nay bạn có thể xài tối đa bao nhiêu”.
 
